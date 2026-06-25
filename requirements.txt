@@ -1,0 +1,9 @@
+# Core: the deep agent abstraction from LangChain
+deepagents>=0.0.5
+
+# Model + tool-calling plumbing (any tool-calling model works)
+langchain>=0.3.0
+langchain-anthropic>=0.3.0   # swap for langchain-openai if you prefer GPT
+
+# Used by the illustrative examples for a simple web "search" tool.
+# The from_scratch/ example needs NONE of these — it runs on a mock LLM.
